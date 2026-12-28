@@ -969,7 +969,7 @@
       {
        "q": "720p",
        "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep01.mp4",
-       "s": 62057910
+       "s": 37977526
       }
      ]
     },
@@ -980,7 +980,7 @@
       {
        "q": "720p",
        "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep02.mp4",
-       "s": 49970679
+       "s": 33098818
       }
      ]
     },
@@ -991,7 +991,7 @@
       {
        "q": "720p",
        "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep03.mp4",
-       "s": 35744520
+       "s": 25265758
       }
      ]
     },
@@ -1013,7 +1013,7 @@
       {
        "q": "720p",
        "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep05.mp4",
-       "s": 35110292
+       "s": 16506738
       }
      ]
     },
@@ -1035,7 +1035,7 @@
       {
        "q": "720p",
        "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep07.mp4",
-       "s": 30400871
+       "s": 16515889
       }
      ]
     },
@@ -1057,7 +1057,7 @@
       {
        "q": "720p",
        "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep09.mp4",
-       "s": 30877213
+       "s": 20244412
       }
      ]
     },
@@ -1068,7 +1068,447 @@
       {
        "q": "720p",
        "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep10.mp4",
-       "s": 38338852
+       "s": 23794603
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "t": "الحلقة 11",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep11.mp4",
+       "s": 15705616
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "t": "الحلقة 12",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep12.mp4",
+       "s": 15631700
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "t": "الحلقة 13",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep13.mp4",
+       "s": 19570938
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "t": "الحلقة 14",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep14.mp4",
+       "s": 10858976
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "t": "الحلقة 15",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep15.mp4",
+       "s": 10154230
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "t": "الحلقة 16",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep16.mp4",
+       "s": 26870063
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "t": "الحلقة 17",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep17.mp4",
+       "s": 17705918
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "t": "الحلقة 18",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep18.mp4",
+       "s": 23731033
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "t": "الحلقة 19",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep19.mp4",
+       "s": 23673919
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "t": "الحلقة 20",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep20.mp4",
+       "s": 25179547
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "t": "الحلقة 21",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep21.mp4",
+       "s": 34070075
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "t": "الحلقة 22",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep22.mp4",
+       "s": 16198264
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "t": "الحلقة 23",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep23.mp4",
+       "s": 15808613
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "t": "الحلقة 24",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep24.mp4",
+       "s": 23346318
+      }
+     ]
+    },
+    {
+     "n": 25,
+     "t": "الحلقة 25",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep25.mp4",
+       "s": 19738503
+      }
+     ]
+    },
+    {
+     "n": 26,
+     "t": "الحلقة 26",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep26.mp4",
+       "s": 27775180
+      }
+     ]
+    },
+    {
+     "n": 27,
+     "t": "الحلقة 27",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep27.mp4",
+       "s": 15986748
+      }
+     ]
+    },
+    {
+     "n": 28,
+     "t": "الحلقة 28",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep28.mp4",
+       "s": 14036887
+      }
+     ]
+    },
+    {
+     "n": 29,
+     "t": "الحلقة 29",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep29.mp4",
+       "s": 19992210
+      }
+     ]
+    },
+    {
+     "n": 30,
+     "t": "الحلقة 30",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep30.mp4",
+       "s": 21753105
+      }
+     ]
+    },
+    {
+     "n": 31,
+     "t": "الحلقة 31",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep31.mp4",
+       "s": 13861878
+      }
+     ]
+    },
+    {
+     "n": 32,
+     "t": "الحلقة 32",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep32.mp4",
+       "s": 11399627
+      }
+     ]
+    },
+    {
+     "n": 33,
+     "t": "الحلقة 33",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep33.mp4",
+       "s": 14069934
+      }
+     ]
+    },
+    {
+     "n": 34,
+     "t": "الحلقة 34",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep34.mp4",
+       "s": 16983346
+      }
+     ]
+    },
+    {
+     "n": 35,
+     "t": "الحلقة 35",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep35.mp4",
+       "s": 13185191
+      }
+     ]
+    },
+    {
+     "n": 36,
+     "t": "الحلقة 36",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep36.mp4",
+       "s": 10541516
+      }
+     ]
+    },
+    {
+     "n": 37,
+     "t": "الحلقة 37",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep37.mp4",
+       "s": 18101332
+      }
+     ]
+    },
+    {
+     "n": 38,
+     "t": "الحلقة 38",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep38.mp4",
+       "s": 15135022
+      }
+     ]
+    },
+    {
+     "n": 39,
+     "t": "الحلقة 39",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep39.mp4",
+       "s": 12522404
+      }
+     ]
+    },
+    {
+     "n": 40,
+     "t": "الحلقة 40",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep40.mp4",
+       "s": 16458078
+      }
+     ]
+    },
+    {
+     "n": 41,
+     "t": "الحلقة 41",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep41.mp4",
+       "s": 13593616
+      }
+     ]
+    },
+    {
+     "n": 42,
+     "t": "الحلقة 42",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep42.mp4",
+       "s": 15449152
+      }
+     ]
+    },
+    {
+     "n": 43,
+     "t": "الحلقة 43",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep43.mp4",
+       "s": 17710662
+      }
+     ]
+    },
+    {
+     "n": 44,
+     "t": "الحلقة 44",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep44.mp4",
+       "s": 11990836
+      }
+     ]
+    },
+    {
+     "n": 45,
+     "t": "الحلقة 45",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep45.mp4",
+       "s": 10435050
+      }
+     ]
+    },
+    {
+     "n": 46,
+     "t": "الحلقة 46",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep46.mp4",
+       "s": 14297370
+      }
+     ]
+    },
+    {
+     "n": 47,
+     "t": "الحلقة 47",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep47.mp4",
+       "s": 16123241
+      }
+     ]
+    },
+    {
+     "n": 48,
+     "t": "الحلقة 48",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep48.mp4",
+       "s": 13186943
+      }
+     ]
+    },
+    {
+     "n": 49,
+     "t": "الحلقة 49",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep49.mp4",
+       "s": 18199632
+      }
+     ]
+    },
+    {
+     "n": 50,
+     "t": "الحلقة 50",
+     "vars": [
+      {
+       "q": "720p",
+       "url": "https://github.com/namous-net-app/media-store-7f3a/releases/download/v2/ep50.mp4",
+       "s": 22300430
       }
      ]
     }
